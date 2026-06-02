@@ -12,6 +12,9 @@ app.get('/insta',(req,res)=>{
     res.send('Harry Instagram')
 })
 
+app.get('/youtube',(req,res)=>{
+    app.send('<h1> hello everyone</h1>')
+})
 app.listen(process.env.PORT,()=>{
     console.log(`Listening in port ${port}`)
 })
